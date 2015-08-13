@@ -15,3 +15,6 @@ I've set up a private Trello board for the project, and defined a set of initial
 10. **Testing & Production** - Hunt bugs, show off product, clean up inconsistencies or errors. Goal is to push the game to production quality.
 
 Obviously, this is just an initial list, and is subject to change. I'm new to making games, and there's a lot I don't know, but this will get me started.
+
+# Starting out - Aug 13, 2015
+Last night, I worked on getting the basics of the windowing system up and running. For some reason, the files did not commit correctly to Github; I'll have to take another look at that tonight. I was able to load a background and object image, and implemented simple drag-and-drop of the object image around the screen. I've gotten rid of some code that isn't useful yet, and added a Resources class for simplifying asset loading. My goal for tomorrow is to get some simple animation working, and start putting together the start of the Customer class.
